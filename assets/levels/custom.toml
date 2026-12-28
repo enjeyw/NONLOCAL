@@ -1,0 +1,24 @@
+name = "Mixed Salvo"
+seed = 42
+
+[wave]
+count = 9
+interval = { dist = "uniform", min = 8, max = 9 }
+rotation = -100
+
+[[wave.group]]
+name = "Cluster"
+count = 3
+launch_offset = [0, 0.3]
+bearing = { dist = "normal", mean = -70, stddev = 22, min = -105, max = -35 }
+range = [810, 980]
+closing_speed = 92
+tangential_speed = 0
+
+[[wave.group]]
+name = "Fast"
+count = 1
+launch_offset = { dist = "choice", values = [-0.2, 0.1, 0.75], weights = [1, 2, 6] }
+bearing = [65, 85]
+range = [900, 1360]
+closing_speed = [285, 360]

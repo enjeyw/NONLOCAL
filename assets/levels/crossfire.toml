@@ -1,0 +1,60 @@
+name = "03 / Crossfire"
+seed = 303
+angle_unit = "radians"
+speed_scale = 1.15
+
+[wave]
+count = 7
+interval = 9
+# Start the next salvo on the opposite side, with a small variation in angle.
+rotation = [3.05, 3.23]
+
+# Preserve alternating flanks and the order of the three tracks on each side.
+
+[[wave.group]]
+name = "Track 1"
+count = 1
+launch_offset = 0
+bearing = [-0.03, 0.03]
+range = [867, 893]
+closing_speed = 106
+
+[[wave.group]]
+name = "Track 2"
+count = 1
+launch_offset = [0.45, 0.55]
+bearing = [2.62, 2.68]
+range = [867, 893]
+closing_speed = 106
+
+[[wave.group]]
+name = "Track 3"
+count = 1
+launch_offset = [0.95, 1.05]
+bearing = [0.15, 0.21]
+range = [867, 893]
+closing_speed = 106
+
+[[wave.group]]
+name = "Track 4"
+count = 1
+launch_offset = [1.45, 1.55]
+bearing = [2.80, 2.86]
+range = [867, 893]
+closing_speed = 106
+
+[[wave.group]]
+name = "Track 5"
+count = 1
+launch_offset = [1.95, 2.05]
+bearing = [0.33, 0.39]
+range = [867, 893]
+closing_speed = 106
+
+[[wave.group]]
+name = "Track 6"
+count = 1
+launch_offset = [2.45, 2.55]
+bearing = [2.98, 3.04]
+range = [867, 893]
+closing_speed = 106

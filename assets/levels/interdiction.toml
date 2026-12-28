@@ -1,0 +1,16 @@
+name = "01 / Interdiction"
+seed = 101
+angle_unit = "radians"
+speed_scale = 1.15
+
+[wave]
+count = 21
+interval = 3
+rotation = [1.95, 2.8]
+
+[[wave.group]]
+name = "Inbound"
+count = 1
+bearing = [2.25, 2.55]
+range = [825, 960]
+closing_speed = [44, 52]

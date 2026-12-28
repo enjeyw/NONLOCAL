@@ -1,0 +1,16 @@
+name = "02 / Barrage"
+seed = 202
+angle_unit = "radians"
+speed_scale = 1.15
+
+[wave]
+count = 47
+interval = 1.5
+rotation = { dist = "normal", mean = 1.58, stddev = 0.04, min = 1.50, max = 1.66 }
+
+[[wave.group]]
+name = "Inbound"
+count = 1
+bearing = 1.58
+range = [845, 915]
+closing_speed = [126, 134]

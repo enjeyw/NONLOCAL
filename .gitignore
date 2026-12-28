@@ -1,0 +1,16 @@
+/target
+
+/cad/__cadgen__/
+/cad/__pycache__/
+
+.DS_Store
+/.designer/
+
+# Keep local drafts and generated design studies outside the release.
+/.ruff_cache/
+/cad/*
+!/cad/kestrel.py
+/docs/*
+!/docs/architecture.md
+!/docs/crossfire.py
+!/docs/demo.gif

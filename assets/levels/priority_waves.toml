@@ -1,0 +1,43 @@
+name = "05B / Priority Waves"
+seed = 84
+angle_unit = "radians"
+speed_scale = 1.15
+
+[wave]
+count = 9
+interval = 8.5
+rotation = -1.75
+# Anchor each wave to its earliest launch, including the early fast track.
+align_first_launch = true
+
+[[wave.group]]
+name = "Near"
+count = 1
+bearing = -0.7
+range = [800, 830]
+closing_speed = 80
+
+[[wave.group]]
+name = "Middle"
+count = 1
+launch_offset = 0.15
+bearing = -1.25
+range = [875, 915]
+closing_speed = 80
+
+[[wave.group]]
+name = "Far"
+count = 1
+launch_offset = 0.3
+bearing = -1.75
+range = [960, 1000]
+closing_speed = 80
+
+[[wave.group]]
+name = "Fast"
+count = 1
+# Two thirds of the probability falls after the slow cluster.
+launch_offset = { dist = "choice", values = [-0.2, 0.1, 0.25, 0.6, 0.7, 0.8], weights = [1, 1, 1, 2, 2, 2] }
+bearing = { dist = "normal", mean = 1.3, stddev = 0.06, min = 1.18, max = 1.42 }
+range = [800, 1380]
+time_to_impact = 4.1

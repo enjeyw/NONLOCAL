@@ -1,0 +1,17 @@
+name = "08 / Dead Reckoning"
+seed = 808
+angle_unit = "radians"
+speed_scale = 1.15
+
+[wave]
+count = 8
+interval = 8
+rotation = [2.25, 2.55]
+
+[[wave.group]]
+name = "Spiral"
+count = 1
+bearing = [2.3, 2.5]
+range = [850, 910]
+closing_speed = [82, 88]
+tangential_speed = { dist = "choice", values = [-235, -210, -195, 195, 210, 225] }
